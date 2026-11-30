@@ -1,0 +1,14 @@
+{
+  "name": "vitest-non-ascii-name-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:trace": "vitest run -c vitest.trace.config.ts"
+  },
+  "devDependencies": {
+    "@vitest/browser-playwright": "5.1.2",
+    "playwright": "^1.63.0",
+    "vitest": "5.1.2"
+  }
+}
