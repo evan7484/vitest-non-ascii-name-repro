@@ -1,3 +1,5 @@
+Reproduction for https://github.com/vitest-dev/vitest/issues/12143
+
 # vitest-non-ascii-name-repro
 
 Minimal reproduction for Vitest browser mode: failure screenshots and traces
